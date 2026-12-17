@@ -9,7 +9,7 @@ redirect_from:
 
 I am a PhD student in the [Department of Political Science](https://polisci.wustl.edu/) at Washington University in St. Louis.
 
-I am a scholar of international and comparative political economy. Particularly, I use novel geospatial data to study public opinion and voting behavior related to sovereignty and statebuilding. Methodologically, I use spatial statistics, geospatial analysis, network analysis, and survey experiments.
+I am a scholar of international and comparative political economy. Particularly, I use novel geospatial data to study public opinion and voting behavior related to sovereignty, statebuilding, and trade. Methodologically, I use spatial statistics, geospatial analysis, network analysis, and survey experiments.
 
 My research is [published](publications) or forthcoming in *International Organization*, *International Studies Quarterly*, *Journal of Experimental Political Science*, and *Political Science Research and Methods*.
 
