@@ -3,7 +3,7 @@ title: "External Threat and Support for Secession: Evidence from Greenland amid 
 collection: publications
 permalink: /publication/2026-greenland
 excerpt: 'I exploit a unique empirical opportunity in which a salient U.S. annexation threat escalated in a shock-like manner between two nationwide elections in Greenland held three weeks apart in 2025. I find that the external threat reduced support for secession, and the effects were largest in more capacity-constrained places.'
-date: 2026-10-14
+date: 2027-01-02
 venue: 'International Organization (forthcoming)'
 ---
 
